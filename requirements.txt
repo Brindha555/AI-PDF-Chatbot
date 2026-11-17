@@ -1,0 +1,29 @@
+# ==============================================================================
+# AI PDF Chatbot - Project Dependencies
+# ==============================================================================
+
+# User Interface
+streamlit>=1.35.0
+
+# PDF Text Extraction
+pymupdf>=1.24.0
+
+# Text Processing & Chunking
+langchain>=0.2.0
+langchain-text-splitters>=0.2.0
+
+# Sentence Embeddings (CPU-friendly)
+sentence-transformers>=3.0.0
+
+# Vector Database
+chromadb>=0.5.0
+
+# Google Gemini API (LLM Integration)
+google-genai>=0.1.0
+google-generativeai>=0.7.0
+
+# Environment Variable Management
+python-dotenv>=1.0.0
+
+# Testing and Verification
+pytest>=8.0.0
