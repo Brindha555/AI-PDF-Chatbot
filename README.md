@@ -153,7 +153,7 @@ pytest tests/test_phase1_setup.py -v
 ## 🗺️ Project Development Roadmap
 
 - [x] **Phase 1: Project Setup and Architecture** (Completed)
-- [ ] **Phase 2: PDF Upload and Text Extraction**
+- [x] **Phase 2: PDF Upload and Text Extraction** (Completed)
 - [ ] **Phase 3: Text Cleaning and Chunking**
 - [ ] **Phase 4: Embeddings Generation**
 - [ ] **Phase 5: Vector Database Integration**

@@ -47,7 +47,8 @@ CHUNK_OVERLAP: int = int(os.getenv("CHUNK_OVERLAP", "100"))
 TOP_K_RESULTS: int = int(os.getenv("TOP_K_RESULTS", "4"))
 
 # ------------------------------------------------------------------------------
-# File Storage Paths
+# File Storage & PDF Validation Settings
 # ------------------------------------------------------------------------------
 SAMPLE_PDFS_DIR: Path = BASE_DIR / "data" / "sample_pdfs"
 UPLOADED_PDFS_DIR: Path = BASE_DIR / "data" / "uploaded_pdfs"
+MAX_PDF_SIZE_MB: int = int(os.getenv("MAX_PDF_SIZE_MB", "50"))
