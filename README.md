@@ -154,7 +154,7 @@ pytest tests/test_phase1_setup.py -v
 
 - [x] **Phase 1: Project Setup and Architecture** (Completed)
 - [x] **Phase 2: PDF Upload and Text Extraction** (Completed)
-- [ ] **Phase 3: Text Cleaning and Chunking**
+- [x] **Phase 3: Text Cleaning and Chunking** (Completed)
 - [ ] **Phase 4: Embeddings Generation**
 - [ ] **Phase 5: Vector Database Integration**
 - [ ] **Phase 6: Semantic Search and Retrieval**
