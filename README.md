@@ -155,7 +155,7 @@ pytest tests/test_phase1_setup.py -v
 - [x] **Phase 1: Project Setup and Architecture** (Completed)
 - [x] **Phase 2: PDF Upload and Text Extraction** (Completed)
 - [x] **Phase 3: Text Cleaning and Chunking** (Completed)
-- [ ] **Phase 4: Embeddings Generation**
+- [x] **Phase 4: Embeddings Generation** (Completed)
 - [ ] **Phase 5: Vector Database Integration**
 - [ ] **Phase 6: Semantic Search and Retrieval**
 - [ ] **Phase 7: Gemini API Integration**
